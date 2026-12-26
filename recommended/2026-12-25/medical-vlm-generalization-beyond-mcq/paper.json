@@ -1,0 +1,13 @@
+{
+  "id": "medical-vlm-generalization-beyond-mcq",
+  "title": "Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning",
+  "authors": ["Ahmet Salih Yaman", "Yaşar Utku Alçalar", "Yingxue Zhou", "Mehmet Akçakaya"],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "citations": 0,
+  "percentile": null,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.20265v1",
+  "abstract": "Vision-language models (VLMs) have demonstrated strong visual reasoning capabilities and are increasingly adopted for medical imaging, including MRI. However, pathology recognition with medical VLMs is commonly trained and evaluated using multiple-choice questions (MCQs), leaving their generalization beyond predefined answer choices unclear. On a fastMRI+ derived knee and brain MRI benchmark, we show that an MCQ-trained VLM achieves 96% accuracy in the standard MCQ setting, but performance drops to 57% when answer choices are shuffled and falls below 7% when the model must identify the pathology from the full curated vocabulary, revealing limited generalization beyond the MCQ setting. To address this limitation, we propose a two-stage training framework over the full pathology vocabulary. We first perform parameter-efficient supervised fine-tuning, followed by Group Relative Policy Optimization (GRPO) to further improve generalization, yielding substantial gains in full-vocabulary (FV) accuracy and robustness to answer-option order. We further extend the framework with Rank-DDx, which generates a ranked top-3 differential using rank-wise credit assignment and substantially improves top-3 recall while preserving top-1 accuracy. Our results highlight the importance of moving beyond MCQ-based training toward more generalizable and clinically meaningful pathology recognition with medical VLMs. Code will be released.",
+  "axes": ["평가 형식 의존성", "전체 소견 목록 판별"]
+}
